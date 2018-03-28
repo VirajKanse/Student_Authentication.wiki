@@ -1,4 +1,4 @@
-Open the register.php file in sublime and paste the following code in it:
+Open the "_register.php_" file in sublime and paste the following code in it:
 
 ```
 
@@ -50,6 +50,6 @@ Open the register.php file in sublime and paste the following code in it:
 
 ```
 
-First is that our form's action attribute is set to register.php. This means that when the form submit button is clicked, all the data in the form will be submitted to the same page (register.php). The part of the code that receives this form data is written in the server.php file and that's why we are including it at the very top of the register.php file.
+First is that our form's action attribute is set to "_register.php_". This means that when the form **submit button** is clicked, all the data in the form will be submitted to the same page (_register.php_). The part of the code that receives this form data is written in the "_server.php_" file and that's why we are including it at the very top of the "_register.php_" file.
 
-Notice also that we are including the errors.php file to display form errors.
+Notice also that we are including the "_errors.php_" file to display form errors.
