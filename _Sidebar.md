@@ -10,4 +10,5 @@
   * [Logging In The User](https://github.com/VirajKanse/Student_Authentication/wiki/Logging-In-The-User)
   * [Index.php](https://github.com/VirajKanse/Student_Authentication/wiki/Index.php)
 * [Webpage view](https://github.com/VirajKanse/Student_Authentication/wiki/Webpage)
-   *[Screenshots](https://github.com/VirajKanse/Student_Authentication/wiki/Screenshots)
+  * [Screenshots](https://github.com/VirajKanse/Student_Authentication/wiki/Screenshots)
+  * [GIFs](https://github.com/VirajKanse/Student_Authentication/wiki/GIFs)
