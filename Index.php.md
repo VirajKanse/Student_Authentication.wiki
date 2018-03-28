@@ -68,4 +68,3 @@ The second if statement checks if the user has clicked the logout button. If yes
 
 And that's it!
 
-Now go on, customize it to suit your needs and build an awesome site. If you have any worries or anything you need to clarify, leave it in the comments below and help will come.
