@@ -1,8 +1,8 @@
-When a user is registered in the database, they are immediately logged in and redirected to the index.php page <br>
+When a **user** is **registered** in the **database**, they are immediately **logged in** and **redirected** to the "_index.php_" page <br>
 
 And that's it for registration. Let's look at user login.<br>
 
-Open the login.php file in sublime and put this code inside it:
+Open the "_login.php_" file in sublime and put this code inside it:
 
 ```
 
@@ -46,4 +46,4 @@ Open the login.php file in sublime and put this code inside it:
 </html>
 
 ```
-This page is little bit similar to the Register.php
+This page is little bit similar to the "_Register.php_"
