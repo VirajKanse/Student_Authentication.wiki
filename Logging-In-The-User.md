@@ -1,5 +1,5 @@
-Now the code that logs the user in is to be written in the same server.php file.<br>
-So open the server.php file and add this code at the end of the file:
+Now the code that **logs the user in** is to be written in the same "_server.php_" file.<br>
+So open the "_server.php_" file and add this code at the end of the file:
 
 ```
 
