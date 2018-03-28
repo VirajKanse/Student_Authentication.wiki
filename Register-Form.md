@@ -47,4 +47,9 @@ Open the register.php file in sublime and paste the following code in it:
 	<p class="dev">@VirajKanse(ADevDX)</p>
 </body>
 </html>
+
 ```
+
+First is that our form's action attribute is set to register.php. This means that when the form submit button is clicked, all the data in the form will be submitted to the same page (register.php). The part of the code that receives this form data is written in the server.php file and that's why we are including it at the very top of the register.php file.
+
+Notice also that we are including the errors.php file to display form errors.
