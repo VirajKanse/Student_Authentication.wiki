@@ -1,7 +1,7 @@
-Again all this does is check if the user has filled the form correctly, verifies that their credentials match a record from the database and logs them in if it does.<br>
-After logging in, the user is redirected them to the index.php file with a success message.
+Again all this does is check if the user has filled the form correctly, **verifies** that their **credentials match a record** from the **database** and **logs them in** if it does.<br>
+After **logging in**, the user is **redirected** them to the "_index.php_" file with a **success message**.
 
-So now, Open it up and paste the following code in it:
+So now, Open "_Index.php_" and paste the following code in it:
 
 ```
 
@@ -62,9 +62,9 @@ So now, Open it up and paste the following code in it:
 </html>
 
 ```
-The first if statement checks if the user is already logged in. If they are not logged in, they will be redirected to the login page. Hence this page is accessible to only logged in users. If you'd like to make any page accessible only to logged in users, all you have to do is place this if statement at the top of the file.
+The first if statement checks if the user is** already logged in**. If they are **not logged in**, they will be **redirected** to the **login page**. Hence this page is accessible to only **logged in users**. If you'd like to make any page accessible only to logged in users, all you have to do is place this if statement at the top of the file.
 
-The second if statement checks if the user has clicked the logout button. If yes, the system logs them out and redirects them back to the login page.
+The second if statement checks if the user has clicked the **logout button**. If yes, the system logs them **out** and **redirects** them back to the **login page**.
 
 And that's it!
 
