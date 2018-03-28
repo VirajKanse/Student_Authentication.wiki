@@ -1,5 +1,7 @@
 Now create a folder called "Student_Authentication" (you can give any name to the folder) in a directory accessible to our server.<br>
-i.e create the folder inside htdocs (if you are using XAMPP server) or inside www (if you are using wampp server).
+If you are using XAMPP server create the folder inside htdocs <br>
+or <br>
+if you are using wampp server inside create the folder www.
 
 Inside the folder "Student_Authentication", create the following files:
 
