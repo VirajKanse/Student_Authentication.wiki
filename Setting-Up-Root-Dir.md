@@ -1,5 +1,3 @@
-## Setting up root dir
-
 Now create a folder called "Student_Authentication" (you can give any name to the folder) in a directory accessible to our server.<br>
 i.e create the folder inside htdocs (if you are using XAMPP server) or inside www (if you are using wampp server).
 
