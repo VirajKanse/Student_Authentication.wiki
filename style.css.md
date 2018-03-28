@@ -1,4 +1,4 @@
-Open up the "_style.css_" file in sublime and paste the following ** CSS** in it:
+Open up the "_style.css_" file in sublime and paste the following ** CSS** in it :point_down: :point_down: :point_down: :point_down: :
 
 ```
 
