@@ -1,4 +1,4 @@
-Open the "_register.php_" file in sublime and paste the following code in it:
+Open the "_register.php_" file in sublime and paste the following code in it :point_down: :
 
 ```
 
